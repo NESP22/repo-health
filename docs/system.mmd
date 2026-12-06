@@ -1,0 +1,6 @@
+%% repo-health: manual trigger -> sync script -> GitHub repo state -> unknown user. System names only, no personal data.
+flowchart LR
+  D["Developer, manual<br/>Mac ~/Projects/repo-health or Windows C:\Projects\repo-health"] --> S["dev-utilities/safe-github-sync.ps1 / .sh"]
+  S --> G[("GitHub NESP22/repo-health")]
+  G --> U["Unknown user / consumer"]
+  NT["No scheduled trigger: THEBOSS tasks and workflows are empty for this repo"] -.-> D
