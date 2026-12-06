@@ -9,7 +9,7 @@ Holds a NESP22 repository with standard NESP agent/branch rules ([`AGENTS.md`](A
 Unknown from the repo: no users, consumers, or operational owners are documented.
 
 ## Who maintains it
-Maintained under the shared NESP22 agent rules ([`AGENTS.md`](AGENTS.md)); no specific maintainer or lane is named beyond Craig as owner.
+Maintained under the shared NESP22 agent rules ([`AGENTS.md`](AGENTS.md)); no specific maintainer or lane is named beyond the owner as owner.
 
 ## What starts it
 No THEBOSS tasks in the provided list mention this repo, and no GitHub Actions workflows or deploy config are present in the file list. The sync scripts appear manual; no trigger is documented.
